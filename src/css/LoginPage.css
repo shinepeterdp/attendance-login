@@ -1,0 +1,11 @@
+/* LoginPage.css */
+
+/* You can add custom styles here if needed */
+
+@media (max-width: 768px) {
+    /* Example: Adjust padding or font size on smaller screens */
+    .responsive-text {
+      font-size: 14px;
+    }
+  }
+  

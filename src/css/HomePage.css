@@ -1,0 +1,45 @@
+.attendance-container {
+    margin-top: 20px;
+    text-align: center;
+  }
+  
+  .attendance-buttons {
+    display: flex;
+    justify-content: center;
+    gap: 15px;
+    margin-bottom: 15px;
+  }
+  
+  .btn {
+    padding: 10px 20px;
+    border-radius: 8px;
+    font-weight: bold;
+    transition: transform 0.2s ease-in-out;
+    color: white;
+  }
+  
+  .btn:hover {
+    transform: scale(1.05);
+  }
+  
+  .btn-green {
+    background-color: #16a34a;
+  }
+  
+  .btn-red {
+    background-color: #dc2626;
+  }
+  
+  .btn-yellow {
+    background-color: #eab308;
+  }
+  
+  .btn-orange {
+    background-color: #f97316;
+  }
+  
+  .attendance-info {
+    margin-top: 10px;
+    font-size: 16px;
+  }
+   
