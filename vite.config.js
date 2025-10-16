@@ -1,11 +1,8 @@
-import { defineConfig } from 'vite'
-import react from '@vitejs/plugin-react'
-
-// https://vitejs.dev/config/
+// vite.config.js
 export default defineConfig({
   plugins: [react()],
-  base: '/attendance-login/',
+  base: './',  // Relative paths
   build: {
-    outDir: 'build'
+    outDir: 'dist'
   }
 })
